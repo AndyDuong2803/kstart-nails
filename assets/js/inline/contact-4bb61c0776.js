@@ -1,0 +1,3 @@
+
+            document.documentElement.className = 'js';
+        

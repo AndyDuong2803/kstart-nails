@@ -1,0 +1,395 @@
+
+            
+            .fa {
+                padding: 5px;
+                font-size: 23px;
+                width: 30px;
+                /* text-align: center; */
+                text-decoration: none;
+                margin: 0px;
+                }
+
+                .fa:hover {
+                    opacity: 0.7;
+                }
+
+                .fa-facebook {
+                background: #125688;
+                color: white;
+                }
+
+                .fa-twitter {
+                background: #55ACEE;
+                color: white;
+                }
+
+                .fa-google {
+                background: #dd4b39;
+                color: white;
+                }
+
+                .fa-linkedin {
+                background: #007bb5;
+                color: white;
+                }
+
+                .fa-youtube {
+                background: #bb0000;
+                color: white;
+                }
+
+                .fa-instagram {
+                background: #f70075;
+                color: white;
+                }
+
+                .fa-pinterest {
+                background: #cb2027;
+                color: white;
+                }
+
+                .fa-snapchat-ghost {
+                background: #fffc00;
+                color: white;
+                text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+                }
+
+                .fa-skype {
+                background: #00aff0;
+                color: white;
+                }
+
+                .fa-android {
+                background: #a4c639;
+                color: white;
+                }
+
+                .fa-dribbble {
+                background: #ea4c89;
+                color: white;
+                }
+
+                .fa-vimeo {
+                background: #45bbff;
+                color: white;
+                }
+
+                .fa-tumblr {
+                background: #2c4762;
+                color: white;
+                }
+
+                .fa-vine {
+                background: #00b489;
+                color: white;
+                }
+
+                .fa-foursquare {
+                background: #45bbff;
+                color: white;
+                }
+
+                .fa-stumbleupon {
+                background: #eb4924;
+                color: white;
+                }
+
+                .fa-flickr {
+                background: #f40083;
+                color: white;
+                }
+
+                .fa-yahoo {
+                background: #430297;
+                color: white;
+                }
+
+                .fa-soundcloud {
+                background: #ff5500;
+                color: white;
+                }
+
+                .fa-reddit {
+                background: #ff5700;
+                color: white;
+                }
+
+                .fa-rss {
+                background: #ff6600;
+                color: white;
+                }
+
+            /* Original: https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&#038;subset=latin,latin-ext&#038;display=swap */
+            /* User Agent: Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) Safari/538.1 Daum/4.1 */
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4exQ.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4exQ.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 600;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exQ.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4exQ.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 800;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4exQ.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVc.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVc.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 600;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVc.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVc.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 800;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVc.ttf) format('truetype');
+            }
+
+            /* User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:27.0) Gecko/20100101 Firefox/27.0 */
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4exg.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4exg.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 600;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exg.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4exg.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 800;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4exg.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 600;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 800;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVQ.woff) format('woff');
+            }
+
+            /* User Agent: Mozilla/5.0 (Windows NT 6.3; rv:39.0) Gecko/20100101 Firefox/39.0 */
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4ewA.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4ewA.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 600;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4ewA.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4ewA.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: italic;
+                font-weight: 800;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4ewA.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVI.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url("../../fonts/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVI-adde7fe1ab.woff2") format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 600;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVI.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url("../../fonts/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVI-7606ea8650.woff2") format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Open Sans';
+                font-style: normal;
+                font-weight: 800;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/opensans/v43/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVI.woff2) format('woff2');
+            }
+        

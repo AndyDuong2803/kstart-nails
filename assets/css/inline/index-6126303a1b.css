@@ -1,0 +1,14 @@
+
+                                                                @media only screen and (max-width: 1023px) {
+                                                                    .border-none {
+                                                                        border-left: 0px !important;
+                                                                        border-right: 0px !important;
+                                                                    }
+                                                                }
+
+                                                                @media only screen and (max-width: 767px) {
+                                                                    .border-none {
+                                                                        border-bottom: 0.5px !important;
+                                                                    }
+                                                                }
+                                                            

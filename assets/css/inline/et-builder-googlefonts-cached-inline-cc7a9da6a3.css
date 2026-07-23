@@ -1,0 +1,497 @@
+
+            /* Original: https://fonts.googleapis.com/css?family=Crimson+Text:regular,italic,600,600italic,700,700italic|Vidaloka:regular|Roboto:100,100italic,300,300italic,regular,italic,500,500italic,700,700italic,900,900italic&#038;subset=latin,latin-ext&#038;display=swap */
+            /* User Agent: Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) Safari/538.1 Daum/4.1 */
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlpogwHKFkZgtmSR3NB0oRJfajhfK_M.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 600;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajCOD-Nc_LA.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 700;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajDqDuNc_LA.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJfYQhW.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 600;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJXsCxGAtNV.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 700;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJX1C1GAtNV.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 100;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAb-lg.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAb-lg.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAb-lg.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 500;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAb-lg.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAb-lg.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 900;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAb-lg.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 100;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmaiA8.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmaiA8.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmaiA8.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 500;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmaiA8.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmaiA8.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 900;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmaiA8.ttf) format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Vidaloka';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/vidaloka/v18/7cHrv4c3ipenMKlEavs7wHo.ttf) format('truetype');
+            }
+
+            /* User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:27.0) Gecko/20100101 Firefox/27.0 */
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlpogwHKFkZgtmSR3NB0oRJfajhfK_A.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 600;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajCOD-Nc_LM.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 700;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajDqDuNc_LM.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJfYQhV.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 600;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJXsCxGAtNW.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 700;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJX1C1GAtNW.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 100;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAb-lQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAb-lQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAb-lQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 500;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAb-lQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAb-lQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 900;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAb-lQ.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 100;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmaiAw.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmaiAw.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmaiAw.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 500;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmaiAw.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmaiAw.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 900;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmaiAw.woff) format('woff');
+            }
+
+            @font-face {
+                font-family: 'Vidaloka';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/vidaloka/v18/7cHrv4c3ipenMKlEavs7wHk.woff) format('woff');
+            }
+
+            /* User Agent: Mozilla/5.0 (Windows NT 6.3; rv:39.0) Gecko/20100101 Firefox/39.0 */
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlpogwHKFkZgtmSR3NB0oRJfajhfK_Y.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 600;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajCOD-Nc_LU.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: italic;
+                font-weight: 700;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlprgwHKFkZgtmSR3NB0oRJfajDqDuNc_LU.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJfYQhT.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 600;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJXsCxGAtNQ.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Crimson Text';
+                font-style: normal;
+                font-weight: 700;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJX1C1GAtNQ.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 100;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAb-kw.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAb-kw.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAb-kw.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 500;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAb-kw.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAb-kw.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: italic;
+                font-weight: 900;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAb-kw.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 100;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmaiAo.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 300;
+                font-stretch: normal;
+                font-display: swap;
+                src: url("../../fonts/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmaiAo-cc133d4873.woff2") format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 400;
+                font-stretch: normal;
+                font-display: swap;
+                src: url("../../fonts/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmaiAo-18d28709cd.woff2") format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 500;
+                font-stretch: normal;
+                font-display: swap;
+                src: url("../../fonts/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmaiAo-3da53bf300.woff2") format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 700;
+                font-stretch: normal;
+                font-display: swap;
+                src: url("../../fonts/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmaiAo-0703abe842.woff2") format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 900;
+                font-stretch: normal;
+                font-display: swap;
+                src: url(https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmaiAo.woff2) format('woff2');
+            }
+
+            @font-face {
+                font-family: 'Vidaloka';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url("../../fonts/7cHrv4c3ipenMKlEavs7wH8-1a4a99ec71.woff2") format('woff2');
+            }
+        
