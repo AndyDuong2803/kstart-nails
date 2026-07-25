@@ -28,6 +28,37 @@
   opacity: 1 !important;
   transform: none !important;
 }
+.clone-recovered-slider .et-pb-slider-arrows span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.divi_den_pro_photographer_text_section_1 .et_pb_text_0 {
+  pointer-events: none;
+}
+.dsm-pricelist-header {
+  display: flex;
+  align-items: baseline;
+  width: 100%;
+  min-width: 0;
+}
+.dsm-pricelist-title {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.dsm-pricelist-price {
+  flex: 0 0 auto;
+}
+.dsm-pricelist-separator {
+  flex: 1 1 auto;
+  min-width: 12px;
+}
+.dsm-pricelist-price {
+  white-space: nowrap;
+}
 .clone-recovered-reveal {
   visibility: visible !important;
   opacity: 1 !important;
@@ -97,6 +128,26 @@
   font: 32px/1 sans-serif;
   cursor: pointer;
 }
+.clone-promotion-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483645;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.7);
+  cursor: pointer;
+  animation: clone-lightbox-fade 220ms ease both;
+}
+.clone-promotion-modal img {
+  display: block;
+  width: min(650px, calc(100vw - 48px));
+  max-height: calc(100svh - 48px);
+  border-radius: 14px;
+  object-fit: contain;
+  cursor: default;
+  animation: clone-lightbox-zoom 220ms ease both;
+}
 @keyframes clone-lightbox-fade {
   from { opacity: 0; }
   to { opacity: 1; }
@@ -107,7 +158,19 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .clone-lightbox.clone-lightbox-open,
-  .clone-lightbox.clone-lightbox-open img {
+  .clone-lightbox.clone-lightbox-open img,
+  .clone-promotion-modal,
+  .clone-promotion-modal img {
     animation-duration: 1ms;
+  }
+}
+@media (max-width: 480px) {
+  .clone-promotion-modal {
+    padding: 12px;
+  }
+  .clone-promotion-modal img {
+    width: calc(100vw - 24px);
+    max-height: calc(100svh - 24px);
+    border-radius: 10px;
   }
 }

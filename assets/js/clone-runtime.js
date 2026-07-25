@@ -4,9 +4,54 @@
     : callback();
 
   ready(() => {
+    if (!document.querySelector(".clone-promotion-modal")) {
+      const promotionModal = document.createElement("div");
+      promotionModal.className = "clone-promotion-modal";
+      promotionModal.setAttribute("role", "dialog");
+      promotionModal.setAttribute("aria-modal", "true");
+      promotionModal.setAttribute("aria-label", "KSTAR NAILS promotion");
+      promotionModal.innerHTML =
+        '<img src="assets/images/kstar-nails-pop-up.jpg" alt="KSTAR NAILS special promotion">';
+      document.body.append(promotionModal);
+
+      const closePromotion = () => promotionModal.remove();
+      promotionModal.addEventListener("click", (event) => {
+        if (event.target === promotionModal) closePromotion();
+      });
+      promotionModal.querySelector("img").addEventListener("error", closePromotion);
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && promotionModal.isConnected) closePromotion();
+      });
+    }
+
     document.querySelectorAll(".clone-recovered-slider").forEach((slider) => {
       const slides = Array.from(slider.querySelectorAll(".et_pb_slide"));
       if (!slides.length) return;
+      let controllers = slider.querySelector(".et-pb-controllers");
+      if (!controllers && slides.length > 1) {
+        controllers = document.createElement("div");
+        controllers.className = "et-pb-controllers";
+        slides.forEach((_, index) => {
+          const control = document.createElement("a");
+          control.href = "#";
+          control.textContent = String(index + 1);
+          control.setAttribute("aria-label", "Show slide " + (index + 1));
+          controllers.append(control);
+        });
+        slider.append(controllers);
+      }
+
+      let arrows = slider.querySelector(".et-pb-slider-arrows");
+      if (!arrows && slides.length > 1) {
+        arrows = document.createElement("div");
+        arrows.className = "et-pb-slider-arrows";
+        arrows.innerHTML =
+          '<a class="et-pb-arrow-prev" href="#" aria-label="Previous slide"><span>Previous</span></a>' +
+          '<a class="et-pb-arrow-next" href="#" aria-label="Next slide"><span>Next</span></a>';
+        slider.append(arrows);
+      }
+
+      const controls = controllers ? Array.from(controllers.querySelectorAll("a")) : [];
       let activeIndex = Math.max(0, slides.findIndex((slide) => slide.classList.contains("clone-active-slide")));
       const show = (index) => {
         activeIndex = (index + slides.length) % slides.length;
@@ -16,7 +61,27 @@
           slide.classList.toggle("et-pb-active-slide", active);
           slide.setAttribute("aria-hidden", active ? "false" : "true");
         });
+        controls.forEach((control, controlIndex) => {
+          const active = controlIndex === activeIndex;
+          control.classList.toggle("et-pb-active-control", active);
+          if (active) control.setAttribute("aria-current", "true");
+          else control.removeAttribute("aria-current");
+        });
       };
+      controls.forEach((control, index) => {
+        control.addEventListener("click", (event) => {
+          event.preventDefault();
+          show(index);
+        });
+      });
+      arrows?.querySelector(".et-pb-arrow-prev")?.addEventListener("click", (event) => {
+        event.preventDefault();
+        show(activeIndex - 1);
+      });
+      arrows?.querySelector(".et-pb-arrow-next")?.addEventListener("click", (event) => {
+        event.preventDefault();
+        show(activeIndex + 1);
+      });
       show(activeIndex);
       slider.addEventListener("clone:next", () => show(activeIndex + 1));
       if (slides.length > 1 && slider.classList.contains("et_slider_auto") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
