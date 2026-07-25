@@ -44,6 +44,7 @@
   align-items: baseline;
   width: 100%;
   min-width: 0;
+  margin-bottom: 10px;
 }
 .dsm-pricelist-title {
   flex: 0 1 auto;
@@ -55,6 +56,10 @@
 .dsm-pricelist-separator {
   flex: 1 1 auto;
   min-width: 12px;
+  border-bottom: 1.2px dotted #e5e5e5;
+  border-bottom-style: dotted;
+  margin-left: 10px;
+  margin-right: 10px;
 }
 .dsm-pricelist-price {
   white-space: nowrap;

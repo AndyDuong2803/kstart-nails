@@ -4,7 +4,17 @@
     : callback();
 
   ready(() => {
-    if (!document.querySelector(".clone-promotion-modal")) {
+    const promotionInterval = 30 * 60 * 1000;
+    const promotionLastShownKey = "kstarNailsPromotionLastShown";
+    let shouldShowPromotion = true;
+    try {
+      const lastShown = Number(window.localStorage.getItem(promotionLastShownKey));
+      shouldShowPromotion = !Number.isFinite(lastShown) || Date.now() - lastShown >= promotionInterval;
+    } catch {
+      // Show the promotion when storage is unavailable (for example in a restricted browser mode).
+    }
+
+    if (shouldShowPromotion && !document.querySelector(".clone-promotion-modal")) {
       const promotionModal = document.createElement("div");
       promotionModal.className = "clone-promotion-modal";
       promotionModal.setAttribute("role", "dialog");
@@ -13,6 +23,11 @@
       promotionModal.innerHTML =
         '<img src="assets/images/kstar-nails-pop-up.jpg" alt="KSTAR NAILS special promotion">';
       document.body.append(promotionModal);
+      try {
+        window.localStorage.setItem(promotionLastShownKey, String(Date.now()));
+      } catch {
+        // The popup remains usable even when the browser blocks local storage.
+      }
 
       const closePromotion = () => promotionModal.remove();
       promotionModal.addEventListener("click", (event) => {
